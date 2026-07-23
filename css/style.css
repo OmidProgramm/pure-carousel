@@ -18,6 +18,7 @@ img{
 }
 .slides{
     display: flex;
+    transition: transform .5s ease;
 }
 .slide{
     min-width: 100%;
